@@ -1,70 +1,126 @@
-# Getting Started with Create React App
+A MERN Stack based AI-powered system that provides intelligent product categorization and sustainability impact reporting for e-commerce platforms.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+The platform uses AI-assisted logic to automatically classify eco-friendly products and generate sustainability insights based on purchase amounts.
 
-## Available Scripts
+Project Overview
 
-In the project directory, you can run:
+Rayeva AI Systems helps sustainable marketplaces organize products and show the environmental impact of purchases.
 
-### `npm start`
+The system has two main modules:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+AI Category Generator
+Impact Report Generator
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+These modules help businesses improve product classification, SEO discoverability, and sustainability transparency.
 
-### `npm test`
+Features
+AI Category Generator
+Automatically categorizes a product using its name and description.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Generates:
 
-### `npm run build`
+Primary Category
+Sub Category
+SEO Tags
+Sustainability Filters
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Impact Report Generator
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Generates a sustainability impact report based on the order amount.
+Metrics generated:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Carbon Saved
+Trees Equivalent
+Plastic Reduction
+Sustainability Score
 
-### `npm run eject`
+            USER
+             |
+             |
+        React Frontend
+             |
+             |  (Axios API Requests)
+             |
+        Node.js + Express API
+             |
+             |
+        Controllers / Business Logic
+             |
+             |
+           MongoDB
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Frontend (React)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Responsible for:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+User input forms
+API requests
+Displaying AI results
 
-## Learn More
+Components used:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+ProductForm
+ImpactForm
+Dashboard
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Backend (Node.js + Express)
 
-### Code Splitting
+Handles:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+REST API routes
+Business logic
+AI prompt handling
+Data processing
 
-### Analyzing the Bundle Size
+Database (MongoDB)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Used for:
 
-### Making a Progressive Web App
+Storing generated reports
+Logging AI responses
+Future analytics
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+AI Prompt Design
 
-### Advanced Configuration
+The system uses structured prompts to generate consistent AI outputs.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Product Categorization Prompt
+The AI is guided using structured instructions to classify eco-friendly products.
 
-### Deployment
+Sustainability Impact Prompt
+The impact report generator uses purchase value to calculate sustainability metrics.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Tech Stack
 
-### `npm run build` fails to minify
+Frontend:
+React.js
+Axios
+JavaScript
+CSS
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Backend:
+Node.js
+Express.js
+
+Database:
+MongoDB
+Mongoose
+
+Tools:
+Git
+GitHub
+Postman
+
+Future Improvements:
+
+Real OpenAI API integration
+Advanced sustainability calculations
+Admin analytics dashboard
+Product recommendation engine
+AI-powered eco rating system
+
+Conclusion:
+
+Rayeva AI Systems demonstrates how AI and MERN stack technologies can be used to build intelligent systems that support sustainable commerce and eco-conscious decision making.
+The project showcases AI prompt engineering, full-stack development, and sustainability-focused analytics in a single platform.
